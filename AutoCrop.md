@@ -21,7 +21,7 @@ AutoCrop will remove all pixels rows with values between color and color_second.
 
 # Example:  
 ```
-clip = core.std.AddBorders(clip, top=4, bottom=4, left=8, right=6, color=[30,140,140])  
+clip = core.ffms2.Source(clip_with_borders) 
 clip = core.acrop.AutoCrop(clip, range=10, color=[25,135,135], color_second=[35,145,145])  
 clip = core.resize.Spline36(clip, 1920, 1080)  
 ```
