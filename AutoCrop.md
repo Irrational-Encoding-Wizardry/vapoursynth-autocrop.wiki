@@ -13,8 +13,11 @@ right = range
 color = {0,123,123}  
 color_second = {21,133,133}  
 
+All values for `color` and `color_second` are on the 8-bit scale and will be scaled internally depending on the input clip's bitdepth
+
 # Process:  
-AutoCrop search and crop values that lay between color and color_second.  This process is repeated for every frame.  Output is a clip with varying dimensions.
+AutoCrop will remove all pixels rows with values between color and color_second.  This process is repeated for every frame.  Output is a clip with varying dimensions.
+
 
 # Example:  
 ```
