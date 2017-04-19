@@ -2,7 +2,7 @@
 ```acrop.CropProp(clip)```
 
 # Process:  
-CropProp will crop with values from frame props that named with "CropTopValue" "CropBottomValue" "CropLeftValue" "CropRightValue". Output is a clip with varying dimensions.
+CropProp will crop with values from frame props that named with "CropTopValue", "CropBottomValue", "CropLeftValue",  "CropRightValue". Output is a clip with varying dimensions.
 
 # Example:  
 ```
