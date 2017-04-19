@@ -13,6 +13,8 @@ right = range
 color = {0,123,123}  
 color_second = {21,133,133}  
 
+All values for color and color_second are on the 8-bit scale and will be scaled internally depending on the input clip's bitdepth
+
 # Process:  
 CropValues will search for values between color and color_second. CropValues will write these integer values into the frame props as "CropTopValue", "CropBottomValue", "CropLeftValue", "CropRightValue" as integer.
 
