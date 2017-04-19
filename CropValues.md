@@ -14,7 +14,7 @@ color = {0,123,123}
 color_second = {21,133,133}  
 
 # Process:  
-CropValues will search for values between color and color_second. This values will CropValues write into frame props under the key name "CropTopValue" "CropBottomValue" "CropLeftValue" "CropRightValue" as integer.
+CropValues will search for values between color and color_second. CropValues will write these integer values into the frame props as "CropTopValue", "CropBottomValue", "CropLeftValue", "CropRightValue" as integer.
 
 # Example:  
 ```
